@@ -46,7 +46,7 @@ class SwiggyAdmin(admin.ModelAdmin):
 
 ## OUTPUT
 
-![alt text](<../ex1 ss.png>)
+<img width="1107" height="517" alt="image" src="https://github.com/user-attachments/assets/f32c1d0d-52b2-4dea-b51a-5335db002ed4" />
 
 
 ## RESULT
